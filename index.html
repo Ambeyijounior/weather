@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ Weather Dashboard</h1>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="cityInput" placeholder="Enter city name..." />
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="errorMsg" class="error-message"></div>
+
+        <div id="weatherCard" class="weather-card hidden">
+            <div class="city-header">
+                <h2 id="cityName"></h2>
+            </div>
+            
+            <div class="current-weather">
+                <div class="temp-section">
+                    <div id="weatherIcon" class="weather-icon">🌤️</div>
+                    <div class="temperature">
+                        <span id="temp" class="temp-value">--</span>
+                        <span class="degree">°C</span>
+                    </div>
+                </div>
+                <p id="weatherDesc" class="description">Partly Cloudy</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="label">🌡️ Feels like:</span>
+                    <span id="feelsLike" class="value">--°C</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">💧 Humidity:</span>
+                    <span id="humidity" class="value">--%</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">💨 Wind speed:</span>
+                    <span id="windSpeed" class="value">-- km/h</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">👁️ Visibility:</span>
+                    <span id="visibility" class="value">-- km</span>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3>Forecast</h3>
+                <div id="forecast" class="forecast"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Weather Dashboard. All rights reserved.</p>
+            <p style="margin-top: 8px; font-size: 0.85rem; opacity: 0.9;">Made with ❤️ by Mubarak</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
